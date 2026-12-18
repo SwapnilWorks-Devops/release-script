@@ -5,3 +5,4 @@ mosipdev/mock-relying-party-ui:develop develop-go
 mosipdev/mock-relying-party-service:develop develop-go
 mosipdev/apitest-esignet:develop-go develop-go
 mosipdev/uitest-esignet:develop-go develop-go
+
