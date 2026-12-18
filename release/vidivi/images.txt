@@ -1,2 +1,7 @@
-mosipdev/dsl-orchestrator:release-1.6.x 1.6.x
-mosipdev/dsl-packetcreator:release-1.6.x 1.6.x
+mosipdev/esignet:develop-go develop-go
+mosipdev/oidc-ui:develop-go develop-go
+mosipdev/mock-identity-system:develop develop-go
+mosipdev/mock-relying-party-ui:develop develop-go
+mosipdev/mock-relying-party-service:develop develop-go
+mosipdev/apitest-esignet:develop-go develop-go
+mosipdev/uitest-esignet:develop-go develop-go
