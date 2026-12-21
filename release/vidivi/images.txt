@@ -1,8 +1,4 @@
-mosipdev/esignet:develop-go develop-go
-mosipdev/oidc-ui:develop-go develop-go
-mosipdev/mock-identity-system:develop develop-go
-mosipdev/mock-relying-party-ui:develop develop-go
-mosipdev/mock-relying-party-service:develop develop-go
-mosipdev/apitest-esignet:develop-go develop-go
-mosipdev/uitest-esignet:develop-go develop-go
-
+mosipdev/partner-management-service:release-1.3.x 1.3.x
+mosipdev/policy-management-service:release-1.3.x 1.3.x
+mosipdev/pmp-ui-v2:release-1.3.x 1.3.x
+mosipdev/apitest-pms:release-1.3.x 1.3.x
