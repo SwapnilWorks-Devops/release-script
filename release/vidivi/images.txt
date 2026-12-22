@@ -1,1 +1,2 @@
-mosipdev/kernel-notification-service:develop develop
+mosipdev/authentication-service:release-1.4.x 1.4.x
+mosipdev/apitest-auth:release-1.4.x 1.4.x
